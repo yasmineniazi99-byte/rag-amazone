@@ -1,0 +1,17 @@
+{
+  "id": "amazon",
+  "name": "Amazon 8-K 2026-12-04",
+  "filename": "amazone_10k.pdf",
+  "lang": "en",
+  "pages": 123,
+  "skipped_pages": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "n_chunks": 378,
+  "collection": "amazon",
+  "use_glossary": true,
+  "added": "2026-12-20 00:19"
+}

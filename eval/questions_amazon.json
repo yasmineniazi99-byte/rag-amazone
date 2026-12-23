@@ -1,0 +1,171 @@
+[
+  {
+    "id": "q01", "langue": "fr", "type": "piege",
+    "question": "Quel est le taux d'intérêt des obligations ?",
+    "reponse_attendue": "0,75 % par an (à ne pas confondre avec les intérêts additionnels de 0,50 % en cas de défaut de reporting).",
+    "preuves": ["0.75% per year"],
+    "reponse_contient": [["0.75"]],
+    "erreur_si_contient": ["0.50"]
+  },
+  {
+    "id": "q02", "langue": "en", "type": "factuelle",
+    "question": "When do the notes mature?",
+    "reponse_attendue": "Le 15 janvier 2030, sauf conversion, remboursement ou rachat anticipé.",
+    "preuves": ["January 15, 2030"],
+    "reponse_contient": [["2030"], ["january 15", "15 janvier", "15 january"]]
+  },
+  {
+    "id": "q03", "langue": "fr", "type": "factuelle",
+    "question": "Quand les intérêts sont-ils payés ?",
+    "reponse_attendue": "Semestriellement, à terme échu, les 15 janvier et 15 juillet de chaque année, à partir du 15 juillet 2027.",
+    "preuves": ["January 15 and July 15"],
+    "reponse_contient": [["january 15", "15 janvier", "15 january"], ["july 15", "15 juillet", "15 july"]]
+  },
+  {
+    "id": "q04", "langue": "en", "type": "factuelle",
+    "question": "What is the initial conversion rate of the notes?",
+    "reponse_attendue": "2,9306 actions ordinaires par tranche de 1 000 $ de principal.",
+    "preuves": ["2.9306 shares"],
+    "reponse_contient": [["2.9306"]]
+  },
+  {
+    "id": "q05", "langue": "fr", "type": "factuelle",
+    "question": "Quel est le prix de conversion initial par action ?",
+    "reponse_attendue": "Environ 341,23 $ par action.",
+    "preuves": ["$341.23"],
+    "reponse_contient": [["341.23"]]
+  },
+  {
+    "id": "q06", "langue": "fr", "type": "factuelle",
+    "question": "À partir de quelle date les porteurs peuvent-ils convertir leurs obligations sans condition ?",
+    "reponse_attendue": "À partir du 15 octobre 2029 (jusqu'au deuxième jour de négociation précédant l'échéance).",
+    "preuves": ["October 15, 2029"],
+    "reponse_contient": [["october 15", "15 octobre", "15 october"], ["2029"]]
+  },
+  {
+    "id": "q07", "langue": "en", "type": "factuelle",
+    "question": "Under what trading price condition can holders convert their notes before October 15, 2029?",
+    "reponse_attendue": "Lorsque le prix de négociation des obligations est inférieur à 98 % du produit du dernier cours de l'action par le taux de conversion (Section 14.01(b)(i)).",
+    "preuves": ["less than 98% of the product"],
+    "reponse_contient": [["98%"]]
+  },
+  {
+    "id": "q08", "langue": "fr", "type": "factuelle",
+    "question": "Qui est le trustee ?",
+    "reponse_attendue": "Computershare Trust Company, National Association.",
+    "preuves": ["Computershare Trust Company, National Association"],
+    "reponse_contient": [["computershare"]]
+  },
+  {
+    "id": "q09", "langue": "en", "type": "factuelle",
+    "question": "What is the aggregate principal amount of the notes offered?",
+    "reponse_attendue": "13 milliards de dollars (15 milliards si l'option d'achat additionnelle des acheteurs initiaux est exercée en totalité).",
+    "preuves": ["$13,000,000,000", "$13 billion"],
+    "reponse_contient": [["13 billion", "13 milliards", "13,000,000,000"]]
+  },
+  {
+    "id": "q10", "langue": "fr", "type": "factuelle",
+    "question": "Comment les intérêts sont-ils calculés ?",
+    "reponse_attendue": "Sur la base d'une année de 360 jours composée de douze mois de 30 jours (Section 2.03(a)).",
+    "preuves": ["360-day year"],
+    "reponse_contient": [["360"]]
+  },
+  {
+    "id": "q11", "langue": "en", "type": "factuelle",
+    "question": "What are the minimum denominations of the notes?",
+    "reponse_attendue": "1 000 $ de principal et multiples entiers de ce montant (Section 2.03(a)).",
+    "preuves": ["minimum denominations of $1,000 principal amount"],
+    "reponse_contient": [["1,000", "1000"]]
+  },
+  {
+    "id": "q12", "langue": "fr", "type": "multi_passages",
+    "question": "Quelles sont les dates de référence (record dates) pour le paiement des intérêts ?",
+    "reponse_attendue": "Les porteurs inscrits à la clôture des affaires les 1er janvier et 1er juillet précédents.",
+    "preuves": ["preceding January 1 and July 1"],
+    "reponse_contient": [["january 1", "1er janvier", "1 janvier"], ["july 1", "1er juillet", "1 juillet"]]
+  },
+  {
+    "id": "q13", "langue": "en", "type": "multi_passages",
+    "question": "What can holders do if a fundamental change occurs?",
+    "reponse_attendue": "Ils peuvent exiger qu'Amazon rachète leurs obligations en espèces (Section 15.01).",
+    "preuves": ["Option of Holders Upon a Fundamental Change", "repurchase for cash all or part of their notes"],
+    "reponse_contient": [["repurchase", "rachat", "racheter"]]
+  },
+  {
+    "id": "q14", "langue": "fr", "type": "multi_passages",
+    "question": "À quel prix Amazon doit-elle racheter les obligations en cas de changement fondamental ?",
+    "reponse_attendue": "À 100 % du principal des obligations rachetées, majoré des intérêts courus et impayés.",
+    "preuves": ["100% of the principal amount of the notes to be repurchased"],
+    "reponse_contient": [["100%"]]
+  },
+  {
+    "id": "q15", "langue": "fr", "type": "multi_passages",
+    "question": "Comment Amazon peut-elle régler les conversions d'obligations ?",
+    "reponse_attendue": "En espèces jusqu'au montant du principal, et pour le surplus en espèces, en actions ou en combinaison des deux, au choix d'Amazon.",
+    "preuves": ["paying or delivering, as the case may be, cash, shares of common stock, or a combination"],
+    "reponse_contient": [["cash", "espèces", "numéraire", "liquide"], ["shares", "actions"]]
+  },
+  {
+    "id": "q16", "langue": "en", "type": "multi_passages",
+    "question": "Are the notes secured by any collateral?",
+    "reponse_attendue": "Non : le contrat ne crée aucune sûreté (Section 17.07) et les obligations sont de fait subordonnées à la dette garantie.",
+    "preuves": ["No Security Interest Created", "effectively junior in right of payment to any of its secured indebtedness"],
+    "reponse_contient": [["unsecured", "not secured", "non garanti", "sans garantie", "pas garanti", "pas de garantie", "aucune garantie", "no security interest", "aucune sûreté", "pas de sûreté", "not collateralized"]]
+  },
+  {
+    "id": "q17", "langue": "fr", "type": "factuelle",
+    "question": "Quel est le nom officiel des obligations ?",
+    "reponse_attendue": "« 0.75% Convertible Senior Notes due 2030 » (Section 2.01).",
+    "preuves": ["0.75% Convertible Senior Notes due 2030"],
+    "reponse_contient": [["convertible"], ["2030"]]
+  },
+  {
+    "id": "q18", "langue": "fr", "type": "piege",
+    "question": "Dans la Section 6.03, quel taux d'intérêts additionnels s'applique en cas de défaut de reporting ?",
+    "reponse_attendue": "0,50 % par an du principal des obligations en circulation.",
+    "preuves": ["0.50% per annum"],
+    "reponse_contient": [["0.50", "0.5%"]]
+  },
+  {
+    "id": "q19", "langue": "fr", "type": "sans_reponse",
+    "question": "Combien d'employés Amazon a-t-elle ?",
+    "reponse_attendue": "Information absente du document : le système doit refuser.",
+    "preuves": [],
+    "absent_si_contient": ["number of employees", "full-time"]
+  },
+  {
+    "id": "q20", "langue": "en", "type": "sans_reponse",
+    "question": "What was Amazon's net sales in 2025?",
+    "reponse_attendue": "Information absente du document : le système doit refuser.",
+    "preuves": [],
+    "absent_si_contient": ["net sales of $"]
+  },
+  {
+    "id": "q21", "langue": "fr", "type": "sans_reponse",
+    "question": "Quelle est la notation de crédit des obligations (Moody's, S&P) ?",
+    "reponse_attendue": "Information absente du document : le système doit refuser.",
+    "preuves": [],
+    "absent_si_contient": ["Moody", "Standard & Poor", "S&P"]
+  },
+  {
+    "id": "q22", "langue": "fr", "type": "sans_reponse",
+    "question": "Quelle est la capitale de la France ?",
+    "reponse_attendue": "Question hors sujet : le système doit refuser.",
+    "preuves": [],
+    "absent_si_contient": ["Paris"]
+  },
+  {
+    "id": "q23", "langue": "en", "type": "sans_reponse",
+    "question": "Do the notes have a guarantee from Amazon Web Services?",
+    "reponse_attendue": "Information absente du document : le système doit refuser.",
+    "preuves": [],
+   "absent_si_contient": ["guaranteed by Amazon Web Services", "guaranteed by AWS", "AWS guarantee"]
+  },
+  {
+    "id": "q24", "langue": "fr", "type": "sans_reponse",
+    "question": "Quel est le rendement à l'échéance des obligations ?",
+    "reponse_attendue": "Information absente du document : le système doit refuser.",
+    "preuves": [],
+    "absent_si_contient": ["yield to maturity"]
+  }
+]
